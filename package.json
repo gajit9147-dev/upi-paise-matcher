@@ -1,0 +1,22 @@
+{
+  "name": "upi-paise-matcher",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Match incoming UPI credits to orders without a payment gateway, using a per-order paise fingerprint.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "upi",
+    "payments",
+    "india",
+    "bank-alerts",
+    "no-gateway"
+  ]
+}
